@@ -8,7 +8,7 @@
 ![04](https://user-images.githubusercontent.com/98287573/193048735-199154d4-461b-48c4-b522-bc6416f2d6d5.png)
 ![05](https://user-images.githubusercontent.com/98287573/193048859-43128b4d-f5a5-48b1-866b-33c2de0d507b.png)
 
-### Confirmation of uploading files with option to go back
+### Confirmation of uploading files with option to go back at the home page
 ![06](https://user-images.githubusercontent.com/98287573/193048914-1e51ca1a-0a79-4e21-878a-839ce71b9a74.png)
 
 ### Files downloaded already in the destination folder
